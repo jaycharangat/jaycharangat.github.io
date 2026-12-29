@@ -20,65 +20,100 @@
             <h1>Reinforcement Learning</h1>
         </div>
 
-        <!-- Add one details element per project, with a unique id. -->
-        <details id="blackjack" open>
-            <summary>
-                <span>Project 01</span>
-                Blackjack with Q-learning
-            </summary>
-            <article>
-                <div class="tech-stack">
-                    <span>Python</span>
-                    <span>Gymnasium</span>
-                    <span>NumPy</span>
-                    <span>Matplotlib</span>
+        <div class="projects-grid">
+            <article class="project-card" id="blackjack">
+                <div class="project-visual" aria-hidden="true">
+                    <svg viewBox="0 0 120 80" height="80" fill="none" stroke="currentColor"
+                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <g transform="rotate(-13 42 39)"><rect x="21" y="12" width="41" height="54" rx="5" fill="var(--surface)"/><path d="m34 22 5 7-5 7-5-7Z" fill="currentColor"/></g>
+                        <g transform="rotate(11 75 42)"><rect x="55" y="13" width="41" height="54" rx="5" fill="var(--surface)"/><path d="m75 30 8 10-8 10-8-10Z" fill="#b18a60" stroke="none"/></g>
+                    </svg>
                 </div>
-                <p>
-                    I trained an agent to play 10,000 hands of Blackjack in Gymnasium.
-                    For each hand, the agent tracked its total, the dealer's visible card,
-                    and whether it could count an ace as 11. It learned a score for
-                    each choice, hitting or standing, and gradually made fewer random moves.
-                </p>
-                <a class="project-link" href="https://github.com/jaycharangat/blackjack"
-                   target="_blank" rel="noreferrer">View Blackjack on GitHub &nearr;</a>
-                <h2>How did it play?</h2>
-                <p>
-                    I tested the agent on 10,000 new hands. This time it always
-                    chose the move with the higher learned score. It lost more hands
-                    than it won, averaging &minus;0.0624 reward per hand.
-                </p>
-                <dl class="outcomes">
-                    <div><dt>Wins</dt><dd>42.75%</dd></div>
-                    <div><dt>Draws</dt><dd>8.26%</dd></div>
-                    <div><dt>Losses</dt><dd>48.99%</dd></div>
-                </dl>
-
-                <h2>What did it learn?</h2>
-                <p>
-                    With the dealer showing a six and no usable ace, the agent
-                    preferred to hit on 11 and stand on 20. On 20, it scored
-                    standing at +0.81 and hitting at &minus;0.69.
-                </p>
-                <div class="results-gallery">
-                    <figure>
-                        <a href="images/blackjack/q_table.png">
-                            <img src="images/blackjack/q_table.png" width="2400" height="2000"
-                                 alt="Four heatmaps compare hit and stand scores with and without a usable ace. Standing scores highly on 20 and 21.">
-                            View full Q-table &nearr;
-                        </a>
-                        <figcaption>Red indicates a positive estimated return and blue a negative one.</figcaption>
-                    </figure>
-                    <figure>
-                        <a href="images/blackjack/training_progress.png">
-                            <img src="images/blackjack/training_progress.png" width="2000" height="1200"
-                                 alt="The 200-hand moving average reward trends upward over training but stays below zero.">
-                            View training progress &nearr;
-                        </a>
-                        <figcaption>Average reward over the last 200 hands improved during training but still fluctuated.</figcaption>
-                    </figure>
+                <div class="project-content">
+                    <p class="project-type">TABULAR Q-LEARNING</p>
+                    <h2>Blackjack</h2>
+                    <p>I trained an agent on 10,000 hands to learn when to hit or stand based on its total, the dealer&rsquo;s visible card, and whether it held a usable ace.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>Gymnasium</span>
+                        <span>NumPy</span>
+                    </div>
+                    <a class="project-link" href="https://github.com/jaycharangat/blackjack_qlearning"
+                       target="_blank" rel="noreferrer" aria-label="View Blackjack on GitHub">
+                        View GitHub &rarr;
+                    </a>
                 </div>
             </article>
-        </details>
+
+            <article class="project-card" id="cartpole">
+                <div class="project-visual" aria-hidden="true">
+                    <svg viewBox="0 0 120 80" height="80" fill="none" stroke="currentColor"
+                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 67H111M60 49 76 12" stroke-width="3"/><circle cx="76" cy="12" r="5" fill="#c6ad8c"/><rect x="34" y="44" width="52" height="13" rx="4" fill="var(--surface)"/><circle cx="46" cy="62" r="5"/><circle cx="74" cy="62" r="5"/><circle cx="60" cy="50" r="2" fill="currentColor"/>
+                    </svg>
+                </div>
+                <div class="project-content">
+                    <p class="project-type">DEEP Q-LEARNING</p>
+                    <h2>CartPole</h2>
+                    <p>I trained a deep Q-network to balance a pole by moving a cart left or right. The agent averaged 500 points across 100 evaluation episodes.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>Gymnasium</span>
+                        <span>PyTorch</span>
+                    </div>
+                    <a class="project-link" href="https://github.com/jaycharangat/CartPole-Deep-Q-Learning"
+                       target="_blank" rel="noreferrer" aria-label="View CartPole on GitHub">
+                        View GitHub &rarr;
+                    </a>
+                </div>
+            </article>
+
+            <article class="project-card" id="lunar-lander">
+                <div class="project-visual" aria-hidden="true">
+                    <svg viewBox="0 0 120 80" height="80" fill="none" stroke="currentColor"
+                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M42 38 29 55H19M78 38 91 55H101M10 68H110M50 43 46 51H74L70 43"/><path d="M41 43V24L52 12H68L79 24V43Z" fill="var(--surface)"/><circle cx="60" cy="28" r="7"/><path d="M54 55 60 64 66 55" stroke="#b18a60" stroke-width="3"/>
+                    </svg>
+                </div>
+                <div class="project-content">
+                    <p class="project-type">CONTINUOUS CONTROL</p>
+                    <h2>Lunar Lander</h2>
+                    <p>I used Deep Deterministic Policy Gradient (DDPG) to train a lunar lander to adjust its main and side thrusters for a controlled touchdown.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>Gymnasium</span>
+                        <span>PyTorch</span>
+                    </div>
+                    <a class="project-link" href="https://github.com/jaycharangat/Lunar-Lander-Continuous-Control"
+                       target="_blank" rel="noreferrer" aria-label="View Lunar Lander on GitHub">
+                        View GitHub &rarr;
+                    </a>
+                </div>
+            </article>
+
+            <article class="project-card" id="vehicle-routing">
+                <div class="project-visual" aria-hidden="true">
+                    <svg viewBox="0 0 120 80" height="80" fill="none" stroke="currentColor"
+                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M60 41 26 19 12 50 39 64 60 41 82 12 108 31 94 63Z" stroke-dasharray="4 5"/><g fill="var(--surface)"><circle cx="26" cy="19" r="5"/><circle cx="12" cy="50" r="5"/><circle cx="39" cy="64" r="5"/><circle cx="82" cy="12" r="5"/><circle cx="108" cy="31" r="5"/><circle cx="94" cy="63" r="5"/></g><path d="M50 39 60 30 70 39V50H50Z" fill="#c6ad8c"/>
+                    </svg>
+                </div>
+                <div class="project-content">
+                    <p class="project-type">MULTI-AGENT LEARNING</p>
+                    <h2>Vehicle Routing</h2>
+                    <p>I trained a team of vehicles with MADDPG to coordinate pickups, avoid collisions, and return to the depot while respecting each vehicle&rsquo;s carrying capacity.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>PyTorch</span>
+                        <span>NumPy</span>
+                    </div>
+                    <a class="project-link" href="https://github.com/jaycharangat/Multi-Agent-Vehicle-Routing"
+                       target="_blank" rel="noreferrer" aria-label="View Vehicle Routing on GitHub">
+                        View GitHub &rarr;
+                    </a>
+                </div>
+            </article>
+        </div>
     </main>
 </body>
 </html>

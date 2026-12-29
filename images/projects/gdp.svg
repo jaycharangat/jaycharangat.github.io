@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="area" x2="0" y2="1">
+      <stop stop-color="#5b9982" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#5b9982" stop-opacity=".03"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#dee5df">
+    <path d="M36 52H310M36 84H310M36 116H310M36 148H310M36 180H310"/>
+    <path stroke-dasharray="3 4" d="M104 52V180M172 52V180M240 52V180M308 52V180"/>
+  </g>
+  <path d="M36 44V180H314" fill="none" stroke="#9ba8a1"/>
+  <path d="M36 158 59 150 76 154 104 128 121 135 145 112 161 114 172 98 194 112 217 86 231 92 250 70V180H36Z" fill="url(#area)"/>
+  <g fill="white" stroke-width="3" stroke="#39765f" stroke-linejoin="round">
+    <path d="M36 158 59 150 76 154 104 128 121 135 145 112 161 114 172 98 194 112 217 86 231 92 250 70" fill="none"/>
+    <path d="M250 70 269 74 289 53 308 40" stroke="#b37c35" stroke-dasharray="5 4" fill="none"/>
+    <circle cx="104" cy="128" r="4"/><circle cx="172" cy="98" r="4"/>
+    <circle cx="250" cy="70" r="4"/><circle cx="308" cy="40" r="4" stroke="#b37c35"/>
+  </g>
+  <g font-size="12" fill="#45534b">
+    <path d="M36 28h20" stroke="#39765f" stroke-width="3"/><text x="63" y="32">GDP</text>
+    <path d="M106 28h20" stroke="#b37c35" stroke-width="3" stroke-dasharray="5 3"/><text x="133" y="32">Forecast</text>
+    <text x="280" y="199">Time</text>
+  </g>
+</svg>

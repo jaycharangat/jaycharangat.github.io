@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <g id="page" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+      <path d="M-36-55H18L43-30V49Q43 55 37 55H-36Q-43 55-43 49V-48Q-43-55-36-55Z"/>
+      <path d="M18-55V-30H43" fill="none"/>
+      <path d="M-26-28H2M-26-10H26M-26 3H26M-26 16H26M-26 29H6" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    </g>
+  </defs>
+  <g color="#aab6b0" fill="#f6f8f6">
+    <use href="#page" transform="translate(73 115) rotate(-8) scale(.9)"/>
+    <use href="#page" transform="translate(267 115) rotate(8) scale(.9)"/>
+  </g>
+  <rect x="110" y="33" width="120" height="150" rx="14" fill="#e2efe7"/>
+  <use href="#page" transform="translate(170 108) scale(1.1)" color="#39765f" fill="white"/>
+  <rect x="136" y="104" width="68" height="14" rx="3" fill="#edc366" opacity=".65"/>
+  <circle cx="210" cy="158" r="19" fill="#39765f" stroke="white" stroke-width="3"/>
+  <path d="m202 158 6 6 11-13" stroke="white" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="3"/>
+</svg>

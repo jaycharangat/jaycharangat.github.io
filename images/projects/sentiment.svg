@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" font-family="Segoe UI, Arial, sans-serif">
+  <g transform="translate(70 96)" fill="#30795e">
+    <circle r="38" fill="#e1f2e9" stroke="#30795e" stroke-width="2"/>
+    <circle cx="-12" cy="-7" r="3.5"/><circle cx="12" cy="-7" r="3.5"/>
+    <path d="M-15 13 Q0 30 15 13" fill="none" stroke="#30795e" stroke-width="3.5" stroke-linecap="round"/>
+    <text y="68" text-anchor="middle" font-size="15" font-weight="600">Positive</text>
+  </g>
+  <g transform="translate(170 96)" fill="#92671f">
+    <circle r="38" fill="#fcf0cf" stroke="#92671f" stroke-width="2"/>
+    <circle cx="-12" cy="-7" r="3.5"/><circle cx="12" cy="-7" r="3.5"/>
+    <path d="M-15 13 Q0 13 15 13" fill="none" stroke="#92671f" stroke-width="3.5" stroke-linecap="round"/>
+    <text y="68" text-anchor="middle" font-size="15" font-weight="600">Neutral</text>
+  </g>
+  <g transform="translate(270 96)" fill="#b45349">
+    <circle r="38" fill="#fbe4df" stroke="#b45349" stroke-width="2"/>
+    <circle cx="-12" cy="-7" r="3.5"/><circle cx="12" cy="-7" r="3.5"/>
+    <path d="M-15 13 Q0 -4 15 13" fill="none" stroke="#b45349" stroke-width="3.5" stroke-linecap="round"/>
+    <text y="68" text-anchor="middle" font-size="15" font-weight="600">Negative</text>
+  </g>
+
+</svg>

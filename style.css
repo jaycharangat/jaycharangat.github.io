@@ -404,13 +404,20 @@ h1 {
 
 /* Coursework */
 
+#coursework {
+    max-width: 1280px;
+}
+
 .coursework-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    display: flex;
+    flex-wrap: wrap;
     gap: 24px;
 }
 
 .course-category {
+    /* Stack the boxes when their longest course titles no longer fit together. */
+    flex: 1 1 max-content;
+    min-width: 0;
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: 8px;
@@ -540,7 +547,7 @@ footer {
         background-position: left bottom, center;
     }
 
-    .skills-grid, .coursework-grid, .about-container {
+    .skills-grid, .about-container {
         grid-template-columns: 1fr;
         gap: 32px;
     }

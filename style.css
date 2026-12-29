@@ -202,6 +202,46 @@ header {
     box-shadow: 0 14px 45px #413c301a;
 }
 
+.academic-highlights {
+    margin: 32px auto 0;
+    max-width: 330px;
+    text-align: center;
+}
+
+.gpa {
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.gpa strong {
+    font: 36px/1.2 Georgia, serif;
+    letter-spacing: -1px;
+    color: var(--text);
+}
+
+.academic-highlights ul {
+    list-style: none;
+    border-top: 1px solid var(--line);
+    margin-top: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-wrap: balance;
+}
+
+.academic-highlights li {
+    margin-top: 14px;
+}
+
+.academic-highlights span {
+    display: block;
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--muted);
+}
+
 .about-content {
     color: var(--muted);
     font-size: 16px;

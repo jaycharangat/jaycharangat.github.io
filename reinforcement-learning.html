@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reinforcement Learning | Jay Charangat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a class="logo" href="index.html">Jay Charangat</a>
+            <a class="project-link" href="index.html#projects">&larr; All projects</a>
+        </nav>
+    </header>
+
+    <main class="section collection">
+        <div class="section-title">
+            <p>Course projects</p>
+            <h1>Reinforcement Learning</h1>
+        </div>
+
+        <!-- Add one details element per project, with a unique id. -->
+        <details id="blackjack" open>
+            <summary>
+                <span>Project 01</span>
+                Blackjack with Q-learning
+            </summary>
+            <article>
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Gymnasium</span>
+                    <span>NumPy</span>
+                    <span>Matplotlib</span>
+                </div>
+                <p>
+                    I trained an agent to play 10,000 hands of Blackjack in Gymnasium.
+                    For each hand, the agent tracked its total, the dealer's visible card,
+                    and whether it could count an ace as 11. It learned a score for
+                    each choice, hitting or standing, and gradually made fewer random moves.
+                </p>
+                <a class="project-link" href="https://github.com/jaycharangat/blackjack"
+                   target="_blank" rel="noreferrer">View Blackjack on GitHub &nearr;</a>
+                <h2>How did it play?</h2>
+                <p>
+                    I tested the agent on 10,000 new hands. This time it always
+                    chose the move with the higher learned score. It lost more hands
+                    than it won, averaging &minus;0.0624 reward per hand.
+                </p>
+                <dl class="outcomes">
+                    <div><dt>Wins</dt><dd>42.75%</dd></div>
+                    <div><dt>Draws</dt><dd>8.26%</dd></div>
+                    <div><dt>Losses</dt><dd>48.99%</dd></div>
+                </dl>
+
+                <h2>What did it learn?</h2>
+                <p>
+                    With the dealer showing a six and no usable ace, the agent
+                    preferred to hit on 11 and stand on 20. On 20, it scored
+                    standing at +0.81 and hitting at &minus;0.69.
+                </p>
+                <div class="results-gallery">
+                    <figure>
+                        <a href="images/blackjack/q_table.png">
+                            <img src="images/blackjack/q_table.png" width="2400" height="2000"
+                                 alt="Four heatmaps compare hit and stand scores with and without a usable ace. Standing scores highly on 20 and 21.">
+                            View full Q-table &nearr;
+                        </a>
+                        <figcaption>Red indicates a positive estimated return and blue a negative one.</figcaption>
+                    </figure>
+                    <figure>
+                        <a href="images/blackjack/training_progress.png">
+                            <img src="images/blackjack/training_progress.png" width="2000" height="1200"
+                                 alt="The 200-hand moving average reward trends upward over training but stays below zero.">
+                            View training progress &nearr;
+                        </a>
+                        <figcaption>Average reward over the last 200 hands improved during training but still fluctuated.</figcaption>
+                    </figure>
+                </div>
+            </article>
+        </details>
+    </main>
+</body>
+</html>

@@ -306,12 +306,29 @@ h1 {
     box-shadow: inset -1px 0 var(--line);
 }
 
-.work-track::before {
-    content: "";
+.work-track::before, .school-break {
+    grid-row: 1;
     grid-column: var(--start) / span var(--months);
     height: 10px;
+}
+
+.work-track::before {
+    content: "";
     border-radius: 8px;
     background: var(--accent);
+}
+
+.school-break, .school-note::before {
+    background: repeating-linear-gradient(135deg, var(--surface) 0 3px, var(--accent) 3px 5px);
+}
+
+.school-note::before {
+    content: "";
+    display: inline-block;
+    width: 18px;
+    height: 10px;
+    margin-right: 6px;
+    border-radius: 2px;
 }
 
 .work-track.current::before {

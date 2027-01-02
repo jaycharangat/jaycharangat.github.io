@@ -265,7 +265,7 @@ h1 {
 
 .work-years {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     text-align: center;
     color: var(--accent);
     font-size: 14px;
@@ -297,38 +297,22 @@ h1 {
     color: var(--muted);
 }
 
-/* One column per month, starting with January 2022. */
+/* One column per month, starting with January 2025. */
 .work-track {
     display: grid;
-    grid-template-columns: repeat(60, 1fr);
+    grid-template-columns: repeat(24, 1fr);
     align-items: center;
-    background: linear-gradient(to right, var(--line) 1px, transparent 1px) 0 0 / 20% 100%;
+    background: linear-gradient(to right, var(--line) 1px, transparent 1px) 0 0 / 50% 100%;
     box-shadow: inset -1px 0 var(--line);
 }
 
-.work-track::before, .school-break {
+.work-track::before {
     grid-row: 1;
     grid-column: var(--start) / span var(--months);
     height: 10px;
-}
-
-.work-track::before {
     content: "";
     border-radius: 8px;
     background: var(--accent);
-}
-
-.school-break, .school-note::before {
-    background: repeating-linear-gradient(135deg, var(--surface) 0 3px, var(--accent) 3px 5px);
-}
-
-.school-note::before {
-    content: "";
-    display: inline-block;
-    width: 18px;
-    height: 10px;
-    margin-right: 6px;
-    border-radius: 2px;
 }
 
 .work-track.current::before {
